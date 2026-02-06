@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "86531313506",
+    "project_id": "gymmap-beec1",
+    "storage_bucket": "gymmap-beec1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86531313506:android:4279aee16559f6676ee63b",
+        "android_client_info": {
+          "package_name": "com.example.gym"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcSeVbt5bHH4kpEeNL6uppgnu4CIAur8g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

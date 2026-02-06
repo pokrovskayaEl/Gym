@@ -1,0 +1,25 @@
+<resources>
+
+
+    <!-- Существующие строки -->
+    <string name="app_name">GoldenGym</string>
+    <string name="app_logo">Логотип GoldenGym</string>
+    <string name="google_login">Войти через Google</string>
+    <string name="facebook_login">Войти через Facebook</string>
+    <string name="apple_login">Войти через Apple</string>
+
+    <!-- Новые строки для регистрации -->
+    <string name="back">Назад</string>
+    <string name="create_account">Создание аккаунта</string>
+    <string name="first_name">Имя</string>
+    <string name="last_name">Фамилия</string>
+    <string name="phone_number">Номер телефона</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+    <string name="password_hint">Минимум 8 символов</string>
+    <string name="terms_agree">Я согласен с условиями пользования и политикой конфиденциальности</string>
+    <string name="create_account_button">Создать аккаунт</string>
+    <string name="fast_registration">Быстрая регистрация</string>
+    <string name="already_have_account">Уже есть аккаунт?</string>
+    <string name="sign_in">Войти</string>
+
+</resources>

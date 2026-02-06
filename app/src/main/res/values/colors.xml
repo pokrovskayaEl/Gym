@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- GoldenGym Colors -->
+    <color name="goldengym_dark">#1A1661</color>
+    <color name="goldengym_light">#C1BDD2</color>
+    <color name="goldengym_gray">#D9D9D9</color>
+    <color name="goldengym_text_dark">#1A1661</color>
+    <color name="goldengym_accent">#FFD700</color>
+
+    <!-- Статусные цвета -->
+    <color name="green">#4CAF50</color>           <!-- Зеленый -->
+    <color name="red">#F44336</color>             <!-- Красный -->
+    <color name="orange">#FF9800</color>          <!-- Оранжевый -->
+
+    <!-- Цвета для кнопок и акцентов -->
+    <color name="primary">#3F51B5</color>
+    <color name="primary_dark">#303F9F</color>
+    <color name="accent">#FF4081</color>
+
+
+
+        <color name="accent_light">#FF8E8E</color>
+
+        <!-- Градиентные цвета -->
+        <color name="gradient_start">#6A11CB</color>
+        <color name="gradient_end">#2575FC</color>
+        <color name="gradient_card_start">#FFFFFF</color>
+        <color name="gradient_card_end">#F5F5F5</color>
+
+        <!-- Текст -->
+        <color name="text_primary">#1A1A2E</color>
+        <color name="text_secondary">#4A4A68</color>
+        <color name="text_light">#8A8AA3</color>
+        <color name="text_white">#FFFFFF</color>
+
+        <!-- Фоны -->
+        <color name="background">#F8F9FF</color>
+        <color name="surface">#FFFFFF</color>
+        <color name="card_background">#FFFFFF</color>
+
+        <!-- Дополнительные -->
+        <color name="success">#4CAF50</color>
+        <color name="warning">#FF9800</color>
+        <color name="error">#F44336</color>
+        <color name="info">#2196F3</color>
+
+        <!-- Прозрачности -->
+        <color name="white_20">#33FFFFFF</color>
+        <color name="black_10">#1A000000</color>
+        <color name="primary_10">#1A6A11CB</color>
+
+        <!-- Тени -->
+        <color name="shadow">#20000000</color>
+        <color name="shadow_light">#0A000000</color>
+
+</resources>

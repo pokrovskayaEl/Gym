@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Gym" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Gym" parent="Base.Theme.Gym" />
+
+    <style name="Theme.GoldenGym" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/goldengym_dark</item>
+        <item name="colorPrimaryVariant">@color/goldengym_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/goldengym_light</item>
+        <item name="colorSecondaryVariant">@color/goldengym_light</item>
+        <item name="colorOnSecondary">@color/goldengym_dark</item>
+        <item name="android:windowBackground">@drawable/ic_gym_logo</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+
+
+</resources>
